@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="sessions-oauth-lab"
+version="0.1.0"
+description="Sessions, JWT-like signed tokens, OAuth 2.0 authorization code + PKCE and OIDC claims as tested offline stdlib code. Fictional NorthHarvest scenario."
+requires-python=">=3.10"
+license={text="MIT"}
+dependencies=[]
+[tool.setuptools]
+packages=["sessions_oauth"]
+[tool.pytest.ini_options]
+testpaths=["tests"]
